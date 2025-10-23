@@ -190,5 +190,3 @@ python3 osintscanner_targeted_v2.py -t example.com -q "filetype:env DB_PASSWORD"
 Uso educativo y en entornos controlados. No me hago responsable del uso indebido de la herramienta.
 
 ---
-
-Si quieres que genere además un `CHANGELOG.md`, un ejemplo de `targets.txt` o una plantilla de `Makefile` para instalar dependencias y ejecutar pruebas, dímelo y lo creo.
